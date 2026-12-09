@@ -1,6 +1,6 @@
 # PlayShip Homebrew Tap
 
-Official Homebrew tap for **PlayShip** tools.
+Official Homebrew tap for [**PlayShip**](https://playship.kardlab.site) tools.
 
 ## Install `playship-doctor` (Open-Source CLI)
 

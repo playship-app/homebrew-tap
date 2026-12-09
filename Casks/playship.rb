@@ -8,7 +8,7 @@ cask "playship" do
   url "https://github.com/playship-app/playship/releases/download/v#{version}/PlayShip_0.8.0_#{arch}.dmg"
   name "PlayShip"
   desc "Native Google Play Release Workbench for macOS"
-  homepage "https://github.com/playship-app/playship"
+  homepage "https://playship.kardlab.site"
 
   depends_on macos: ">= :monterey"
 
