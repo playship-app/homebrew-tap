@@ -22,7 +22,7 @@ cask "playship" do
 
   caveats <<~EOS
     PlayShip public beta is not yet Apple-notarized.
-    Install with `--no-quarantine` to skip macOS Gatekeeper prompts:
-      brew install --cask --no-quarantine playship-app/tap/playship
+    Before first launch, run once to clear macOS Gatekeeper quarantine:
+      xattr -cr /Applications/PlayShip.app
   EOS
 end
