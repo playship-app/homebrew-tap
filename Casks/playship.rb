@@ -1,11 +1,11 @@
 cask "playship" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.8.1-beta"
-  sha256 arm:   "06c34e20f4ec6dfc796cb2f0cc61b255daa29512513c6f371646be1423213c43",
-         intel: "8844ca59d76fe107bba46dcc5423272c15d2bddf7c086d6c144620727569af59"
+  version "0.8.2-beta"
+  sha256 arm:   "be83ee917aa2556bfa86fa5733aad0ad7b24d786458a8f0cca8607e8deef1332",
+         intel: "a47442018ba623e74a13011df63c50b41643b24767d066105c89c6362458374c"
 
-  url "https://github.com/playship-app/playship/releases/download/v#{version}/PlayShip_0.8.1_#{arch}.dmg"
+  url "https://github.com/playship-app/playship/releases/download/v#{version}/PlayShip_0.8.2_#{arch}.dmg"
   name "PlayShip"
   desc "Native Google Play Release Workbench for macOS"
   homepage "https://playship.kardlab.site"
